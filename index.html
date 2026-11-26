@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title> Patel Meet | MERN Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <canvas id="bg"></canvas>
+  <div class="cursor-glow"></div>
+
+  <header class="nav">
+    <a href="#top" class="logo">AM<span>.dev</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-label="Toggle menu">☰</button>
+    <nav class="links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact" class="pill">Hire me</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- hero -->
+    <section id="top" class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Hi, my name is</p>
+        <h1> Patel Meet <span class="dot">.</span></h1>
+        <h2 class="role">I build <span id="typed"></span><span class="caret">|</span></h2>
+        <p class="lead">
+          I'm a full stack developer who likes turning messy product ideas into fast,
+          reliable web apps. Most of my days are spent across React, Node, Express and
+          MongoDB, with a soft spot for clean APIs and interfaces that feel good to use.
+        </p>
+        <div class="cta">
+          <a href="#projects" class="btn primary">See my work</a>
+          <a href="#contact" class="btn ghost">Let's talk</a>
+        </div>
+      </div>
+
+      <div class="code-wrap">
+        <div class="code-card">
+          <div class="bar"><i></i><i></i><i></i><span>server.js</span></div>
+          <pre id="code" class="typing"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- about -->
+    <section id="about" class="section reveal">
+      <h3 class="kicker">01. About me</h3>
+      <div class="about-grid">
+        <div>
+          <p>
+            I started out making tiny HTML pages in a school computer lab and got hooked the
+            first time a button actually did something. Now I work on full stack products end
+            to end: sketching the data model, writing the API, and then fussing over the UI
+            until it feels right on a phone.
+          </p>
+          <p>
+            Outside of work you'll probably find me reading engineering blogs, trying a new
+            coffee place, or refactoring something that already works (I'm getting better at
+            leaving things alone).
+          </p>
+        </div>
+        <div class="stats">
+          <div class="stat"><b data-count="3">0</b><span>years building</span></div>
+          <div class="stat"><b data-count="20">0</b><span>projects </span></div>
+          <div class="stat"><b data-count="13">0</b><span> Portfolio </span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- skills -->
+    <section id="skills" class="section reveal">
+      <h3 class="kicker">02. Tech stack</h3>
+      <h2 class="title">The tools I reach for</h2>
+      <div class="skills">
+        <div>
+          <div class="row"><span>React and Redux</span><span>92%</span></div>
+          <div class="bar-track"><span data-bar="92"></span></div>
+        </div>
+        <div>
+          <div class="row"><span>Node.js and Express</span><span>90%</span></div>
+          <div class="bar-track"><span data-bar="90"></span></div>
+        </div>
+        <div>
+          <div class="row"><span>Mongodb And Mongoose </span><span>82%</span></div>
+          <div class="bar-track"><span data-bar="72"></span></div>
+        </div>
+        <div>
+        <div class="row"><span>Typescript</span><span>90%</span></div>
+          <div class="bar-track"><span data-bar="90"></span></div>
+        </div>
+        <div>
+        <div class="row"><span>Docker, AWS and CI/CD</span><span>70%</span></div>
+        <div class="bar-track"><span data-bar="70"></span></div>
+      </div>
+      </div>
+    </section>
+
+    <!-- projects -->
+    <section id="projects" class="section">
+      <h3 class="kicker reveal">03. Selected work</h3>
+      <h2 class="title reveal">Things I've built</h2>
+      <div class="grid">
+        <article class="card tilt reveal">
+          <span class="tag-year">2025</span>
+          <h4>ShopSphere</h4>
+          <p>
+            A full e-commerce platform with JWT auth, a Stripe checkout flow, and an admin
+            dashboard for managing products and orders.
+          </p>
+          <ul class="stack">
+            <li>React</li>
+            <li>Redux Toolkit</li>
+            <li>Node</li>
+            <li>MongoDB</li>
+            <li>Stripe</li>
+          </ul>
+          <div class="links-row"><a href="#">Live demo</a><a href="#">Source</a></div>
+        </article>
+
+        <article class="card tilt reveal">
+          <span class="tag-year">2025</span>
+          <h4>PulseChat</h4>
+          <p>
+            A real-time chat app with rooms, typing indicators, read receipts, and
+            reconnect handling for flaky mobile networks.
+          </p>
+          <ul class="stack">
+            <li>React</li>
+            <li>Socket.IO</li>
+            <li>Express</li>
+            <li>Redis</li>
+          </ul>
+          <div class="links-row"><a href="#">Live demo</a><a href="#">Source</a></div>
+        </article>
+
+        <article class="card tilt reveal">
+          <span class="tag-year">2024</span>
+          <h4>TaskFlow</h4>
+          <p>
+            A kanban-style task manager with drag and drop, team roles, and activity history
+            so nobody has to ask "who changed this?"
+          </p>
+          <ul class="stack">
+            <li>React</li>
+            <li>TypeScript</li>
+            <li>Node</li>
+            <li>MongoDB</li>
+          </ul>
+          <div class="links-row"><a href="#">Live demo</a><a href="#">Source</a></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- experience -->
+    <section id="experience" class="section reveal">
+      <h3 class="kicker">04. Experience</h3>
+      <h2 class="title">Where I've worked</h2>
+      <div class="timeline">
+        <div class="job">
+          <span class="when">2024 to present</span>
+          <h4>Full Stack Developer, Brightwave Labs</h4>
+          <p>
+            Building and maintaining React and Node services for an analytics product.
+            Mostly API design, performance work, and making the dashboards load faster.
+          </p>
+        </div>
+        <div class="job">
+          <span class="when">2023 to 2024</span>
+          <h4>Junior MERN Developer, PixelForge</h4>
+          <p>
+            Shipped client sites and internal tools. Learned a lot from code reviews and
+            from pairing with senior devs on tricky bugs.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact -->
+    <section id="contact" class="section reveal contact">
+      <h3 class="kicker">05. Let's build something</h3>
+      <h2 class="title">Say hello</h2>
+      <p class="lead-text">
+        Got a project, a role, or just a question about the stack? Send a note and I'll
+        get back to you within a day or two.
+      </p>
+      <form id="contactForm" class="form">
+        <input name="name" placeholder="Your name" required />
+        <input name="email" type="email" placeholder="Your email" required />
+        <textarea name="message" rows="4" placeholder="What are we building?" required></textarea>
+        <button class="btn primary" type="submit">Send message</button>
+        <p id="note" class="note" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>Designed and coded by hand · © 2026 Patel Meet </footer>
+
+  <!-- libraries first, then our own scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r160/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>
